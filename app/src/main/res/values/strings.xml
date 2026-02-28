@@ -1,3 +1,20 @@
 <resources>
-    <string name="app_name">s3-client</string>
+    <string name="app_name">S3 Client</string>
+    <string name="label_endpoint">Endpoint URL (optional)</string>
+    <string name="hint_endpoint">https://s3.amazonaws.com</string>
+    <string name="label_region">Region</string>
+    <string name="hint_region">us-east-1</string>
+    <string name="label_bucket">Bucket Name</string>
+    <string name="hint_bucket">my-bucket</string>
+    <string name="label_access_key">Access Key</string>
+    <string name="hint_access_key">AKIAIOSFODNN7EXAMPLE</string>
+    <string name="label_secret_key">Secret Key</string>
+    <string name="hint_secret_key">Secret access key</string>
+    <string name="btn_connect">Browse Bucket</string>
+    <string name="title_root">/ (root)</string>
+    <string name="empty_folder">No items found</string>
+    <string name="error_required_fields">Bucket, Access Key and Secret Key are required</string>
+    <string name="error_loading">Failed to load: %1$s</string>
+    <string name="cd_folder">Folder</string>
+    <string name="cd_file">File</string>
 </resources>
